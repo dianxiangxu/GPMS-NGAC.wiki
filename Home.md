@@ -17,3 +17,14 @@ Eclipse IDE for Enterprise Java Developers : https://www.eclipse.org/downloads/p
 The following instructions are for Windows 10. For other OS, the installation is the same. 
 
 There are multiple ways of starting the project. We recommend installing and starting the Eclipse IDE first.
+
+The following 3 parts need to be completed (in order): 
+
+# 1. Project Import from Git
+https://github.com/dianxiangxu/GPMS-NGAC/wiki/1.-Project-Import-from-Git
+
+# 2. Tomcat Installation
+https://github.com/dianxiangxu/GPMS-NGAC/wiki/2.-Tomcat-Installation
+
+# 3. MongoDB Import Database
+https://github.com/dianxiangxu/GPMS-NGAC/wiki/3.-MongoDB-Import-Database
