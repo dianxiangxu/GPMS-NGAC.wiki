@@ -34,7 +34,7 @@ https://github.com/dianxiangxu/GPMS-NGAC/wiki/3.-MongoDB-Import-Database
 Contact info for fixing problems: 
 vadpb7@umsystem.edu or dubrovenski.v@gmail.com
 
-# Please try the following tips before contacting the developer: 
+## Please try the following tips before contacting the developer: 
 
 https://github.com/dianxiangxu/GPMS-NGAC/wiki/4.-USEFUL-HINTS-FOR-FIXING-THE-PROJECT
 
